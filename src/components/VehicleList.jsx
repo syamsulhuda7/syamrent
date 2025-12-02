@@ -45,7 +45,7 @@ function VehicleList() {
         <Swiper
           modules={[Autoplay]}
           spaceBetween={20}
-          slidesPerView={3}
+          slidesPerView={1}
           loop={true}
           speed={6000}
           autoplay={{
